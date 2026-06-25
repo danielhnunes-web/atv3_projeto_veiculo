@@ -1,0 +1,1 @@
+import { calcularSeguro, calcularIPVA } from "./script_calculo.js";
