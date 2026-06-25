@@ -10,7 +10,7 @@ function pegarDadosVeiculo(){
     );
 
     let valor = Number(
-        document.querySelector(#valor).value
+        document.querySelector("#valor").value
     );
 
     let tipo = document.querySelector(
