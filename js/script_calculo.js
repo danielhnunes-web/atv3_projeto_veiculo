@@ -46,3 +46,4 @@ function calcularIPVA(valor, tipo, ano){
 export{
     calcularSeguro, calcularIPVA
 };
+
