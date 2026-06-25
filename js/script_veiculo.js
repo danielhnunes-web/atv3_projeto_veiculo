@@ -30,32 +30,25 @@ function pegarDadosVeiculo(){
 
 }
 
+
 function adicionarVeiculo(veiculo){
 
-    let lista = document.querySelector("#listaVeículos");
+    let lista = document.querySelector("#listaCarros");
 
-    let seguro = calcularSeguro(
-        veiculo.valor
-    );
-
-    let ipva = calcularIPVA(
-        veiculo.valor, veiculo.tipo, veiculo.ano
-    );
-
-    let idade = new Date().getFullYear() - veiculo.ano;
 
     let item = document.createElement("li");
 
+
     item.innerHTML = `
-    <h3> ${veiculo.marca} ${veiculo.modelo} </h3>
-    
-    <p> Placa: ${veiculo.placa} </p>
-    
-    <p> Idade: ${idade} anos </p>
-    
-    <P> Seguro: R$ ${seguro.toFixed(2)} </p>
-    
-    <p> IPVA: ${ipva == 0 ? "Isento" : "R$ " + ipva.toFixed(2)} </p>`;
+        Marca: ${veiculo.marca}<br>
+        Modelo: ${veiculo.modelo}<br>
+        Placa: ${veiculo.placa}<br>
+        Ano: ${veiculo.ano}<br>
+        Valor: R$ ${veiculo.valor} reais<br>
+        Combustível: ${veiculo.tipo}
+        <hr><hr>
+    `;
+
 
     lista.appendChild(item);
 }
