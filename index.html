@@ -13,26 +13,85 @@
 
     <div id="geral">
 
-        <form id="form">
+        <form id="formVeiculo">
+        
             <label for="marca">Marca</label>
-            <input type="text" name="marca" id="marca">
-
+            <input type="text" name="marca" id="marca" required>
+        
+        
             <label for="modelo">Modelo</label>
-            <input type="text" name="modelo" id="modelo">
-
+            <input type="text" name="modelo" id="modelo" required>
+        
+        
             <label for="placa">Placa</label>
-            <input type="text" name="placa" id="placa">
-
+            <input type="text" name="placa" id="placa" required>
+        
+        
             <label for="ano">Ano de Fabricação</label>
-            <input type="text" name="ano" id="ano">
-
+            <input type="number" name="ano" id="ano" required>
+        
+        
             <label for="valor">Valor de Mercado</label>
-            <input type="text" name="valor" id="valor">
+            <input type="number" name="valor" id="valor" required>
+        
+        
+        
+            <label>Tipo de Combustível</label>
+        
+        
+            <input 
+            type="radio" 
+            name="tipo" 
+            value="gasolina" 
+            checked>
+        
+            Gasolina       
+        
 
-            <label for="tipo">Tipo de Combustível</label>
-            <input type="text" name="tipo" id="tipo">
+            <input 
+            type="radio" 
+            name="tipo" 
+            value="etanol">
+        
+            Etanol
+               
+        
+            <input 
+            type="radio" 
+            name="tipo" 
+            value="flex">
+        
+            Bicombustível
+              
+        
+            <input 
+            type="radio" 
+            name="tipo" 
+            value="hibrido">
+        
+            Híbrido
+        
+                
+            <input 
+            type="radio" 
+            name="tipo" 
+            value="eletrico">
+        
+            Elétrico    
+        
+            <br><br>
+                
+            <button type="submit" id="btn-submit">Enviar</button>
+            <button type="reset" id="btn-reset">Limpar</button>
+        
         </form>
+        
+        <h2>Veículos Cadastrados</h2>
 
+        <ul id="listaVeiculos">
+            
+
+        </ul>
     </div>
 
 </body>
